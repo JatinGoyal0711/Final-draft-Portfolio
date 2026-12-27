@@ -1,12 +1,5 @@
-﻿# Jatin's Motion Design Portfolio
+# Jatin Goyal, portfolio
 
-A modern, interactive portfolio website showcasing video editing and motion design work. Built with React, Framer Motion, and Tailwind CSS.
+Live at https://www.jatinmotionlab.in
 
-##  Features
-
-- **Hero Section**: Eye-catching introduction with smooth animations
-- **Portfolio Gallery**: Organized project showcase
-- **Motion Graphics**: Local video playback with autoplay and loop
-- **About Section**: Personal branding with interactive effects
-- **Responsive Design**: Mobile-first, fully responsive layout
-
+A static page: everything the site serves is in `public/`. Vercel publishes it on every push to `main`.
